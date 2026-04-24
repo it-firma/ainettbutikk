@@ -1,0 +1,1832 @@
+<!DOCTYPE html>
+<html lang="nb-NO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ainettbutikk.no — Den ultimate norske kunnskapssiden om AI-nettbutikker 2026</title>
+<meta name="description" content="Alt du trenger å vite for å bygge og drifte en nettbutikk i Norge i 2026. 8 plattformer sammenlignet (Shopify, WooCommerce, Custom AI-bygd, Medusa), 7 driftsområder, 16 000+ ord. Uavhengig og objektiv.">
+<link rel="canonical" href="https://ainettbutikk.no/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ainettbutikk.no — AI-nettbutikker 2026">
+<meta property="og:description" content="Den ultimate norske kunnskapssiden om å bygge nettbutikker med AI i 2026.">
+<meta property="og:url" content="https://ainettbutikk.no/">
+<meta property="og:locale" content="nb_NO">
+<meta name="theme-color" content="#0B1226">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232DE8A8'/%3E%3Ctext x='50' y='68' font-family='Inter,sans-serif' font-size='52' font-weight='800' text-anchor='middle' fill='%230B1226'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ainettbutikk.no",
+  "url": "https://ainettbutikk.no",
+  "inLanguage": "nb-NO",
+  "description": "Den ultimate norske kunnskapssiden om å bygge nettbutikker med AI i 2026.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "IT-Firma.no",
+    "url": "https://it-firma.no"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva koster det å starte nettbutikk i Norge?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Minimum 99 kr for domene + 290 kr/mnd for Shopify = ca 3700 kr første år. Realistisk SMB-budsjett: 20000-40000 kr første år."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Shopify eller WooCommerce for norske nettbutikker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shopify for 80 prosent av norske SMB-er. WooCommerce hvis du har eksisterende WordPress eller tekniske team."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Må jeg tilby Vipps i nettbutikken min?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nei, men du mister salg. Vipps har 4M brukere i Norge. Statistikk viser 15-25 prosent lavere frafall i kassen med Vipps Checkout."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvor lang tid tar det å bygge en nettbutikk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shopify: 4-12 timer. WooCommerce: 20-40 timer. Custom AI-bygd: 10-30 timer med Claude eller Cursor."
+      }
+    }
+  ]
+}
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body {
+  font-family: -apple-system, 'Inter', sans-serif;
+  background: #0B1226;
+  color: white;
+  font-size: 16px;
+  line-height: 1.65;
+}
+.inner { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+.section-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 5px 12px;
+  background: rgba(45,232,168,0.08);
+  border: 1px solid rgba(45,232,168,0.2);
+  border-radius: 100px;
+  margin-bottom: 18px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  color: #2DE8A8;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+}
+.section-pill-dot {
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: #2DE8A8;
+  box-shadow: 0 0 6px #2DE8A8;
+}
+
+/* Progress stripe */
+.progress-stripe { position: fixed; top: 0; left: 0; width: 100%; height: 3px; background: rgba(255,255,255,0.06); z-index: 1000; }
+.progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #2DE8A8 0%, #22D3EE 50%, #8B5CF6 100%); transition: width 0.1s; }
+
+/* Nav */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(11,18,38,0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 16px 40px;
+  display: flex; align-items: center; gap: 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.logo { display: flex; align-items: center; gap: 11px; font-weight: 800; font-size: 19px; color: white; text-decoration: none; }
+.logo-circle {
+  width: 36px; height: 36px;
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
+  color: #0B1226; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 800;
+}
+.nav-links { display: flex; gap: 22px; align-items: center; font-size: 13.5px; color: rgba(255,255,255,0.7); flex: 1; }
+.nav-links a { color: inherit; text-decoration: none; transition: color 0.15s; }
+.nav-links a:hover, .nav-links a.active { color: #2DE8A8; }
+.nav-cta {
+  margin-left: auto;
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
+  color: #0B1226;
+  padding: 10px 18px; border-radius: 100px;
+  text-decoration: none; font-size: 13.5px; font-weight: 700;
+  transition: transform 0.15s;
+}
+.nav-cta:hover { transform: translateY(-1px); }
+
+/* Breadcrumb */
+.breadcrumb {
+  padding: 20px 40px;
+  background: rgba(0,0,0,0.15);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+}
+.breadcrumb .inner { max-width: 1100px; }
+.breadcrumb a { color: rgba(255,255,255,0.7); text-decoration: none; }
+.breadcrumb a:hover { color: #2DE8A8; }
+.breadcrumb span { margin: 0 10px; color: rgba(255,255,255,0.3); }
+
+/* Article hero */
+.article-hero {
+  padding: 70px 40px 40px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  position: relative;
+  overflow: hidden;
+}
+.article-hero::before {
+  content: '';
+  position: absolute;
+  top: 20%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px; height: 200px;
+  background: radial-gradient(ellipse, rgba(45,232,168,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+.article-hero .inner { position: relative; z-index: 1; }
+.article-hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin-bottom: 18px;
+  color: white;
+}
+.article-hero .lede {
+  font-size: 18px;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.6;
+  max-width: 720px;
+}
+.article-meta {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+  letter-spacing: 0.1em;
+  flex-wrap: wrap;
+}
+.article-meta span { display: inline-flex; align-items: center; gap: 6px; }
+.article-meta-dot { width: 5px; height: 5px; border-radius: 50%; background: #2DE8A8; box-shadow: 0 0 6px #2DE8A8; }
+
+/* Article body */
+article { padding: 50px 40px 70px; }
+article .inner { max-width: 760px; }
+article h2 {
+  font-size: clamp(24px, 3.5vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin: 44px 0 14px;
+  color: white;
+  line-height: 1.2;
+}
+article h3 {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 28px 0 10px;
+  color: white;
+}
+article p {
+  color: rgba(255,255,255,0.78);
+  line-height: 1.75;
+  margin-bottom: 15px;
+}
+article p strong { color: white; font-weight: 700; }
+article ul, article ol { margin: 14px 0 20px 24px; color: rgba(255,255,255,0.78); }
+article li { margin-bottom: 7px; line-height: 1.75; }
+article a { color: #2DE8A8; text-decoration: none; font-weight: 500; }
+article a:hover { text-decoration: underline; }
+article hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.15) 50%, transparent 100%);
+  margin: 40px 0;
+}
+
+/* Info box */
+.info-box {
+  background: rgba(45,232,168,0.05);
+  border: 1px solid rgba(45,232,168,0.2);
+  border-left: 3px solid #2DE8A8;
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin: 22px 0;
+}
+.info-box-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: #2DE8A8;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.info-box p { margin: 0; color: rgba(255,255,255,0.8); font-size: 14.5px; }
+
+.warn-box {
+  background: rgba(239,68,68,0.05);
+  border: 1px solid rgba(239,68,68,0.2);
+  border-left: 3px solid #EF4444;
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin: 22px 0;
+}
+.warn-box-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: #FCA5A5;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.warn-box p { margin: 0; color: rgba(255,255,255,0.8); font-size: 14.5px; }
+
+/* Code */
+pre.code-block {
+  background: #0A0F1F !important;
+  border: 1px solid rgba(45,232,168,0.15);
+  border-radius: 12px;
+  padding: 20px 24px;
+  overflow-x: auto;
+  margin: 16px 0 24px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.85);
+  position: relative;
+}
+pre.code-block::before {
+  content: attr(data-lang);
+  position: absolute;
+  top: 12px; right: 16px;
+  font-size: 10px;
+  color: rgba(45,232,168,0.6);
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+pre.code-block .kw { color: #C084FC; }
+pre.code-block .str { color: #2DE8A8; }
+pre.code-block .com { color: rgba(255,255,255,0.4); font-style: italic; }
+pre.code-block .tag { color: #22D3EE; }
+pre.code-block .attr { color: #FCA5A5; }
+code.inline {
+  background: rgba(45,232,168,0.08);
+  border: 1px solid rgba(45,232,168,0.15);
+  border-radius: 5px;
+  padding: 2px 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.88em;
+  color: #2DE8A8;
+}
+
+/* Facts table */
+.facts {
+  background: #0F1832;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin: 28px 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px 30px;
+  position: relative;
+  overflow: hidden;
+}
+.facts::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, #2DE8A8 50%, transparent 100%);
+}
+.fact { display: flex; flex-direction: column; gap: 3px; }
+.fact-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: rgba(255,255,255,0.45);
+  letter-spacing: 0.12em;
+  font-weight: 700;
+}
+.fact-value {
+  color: white;
+  font-weight: 700;
+  font-size: 15px;
+}
+.fact-value.highlight {
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Next navigation */
+.next-nav {
+  background: #0F1832;
+  padding: 50px 40px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.next-nav .inner {
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.next-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 22px 24px;
+  text-decoration: none;
+  transition: all 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.next-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(45,232,168,0.4) 50%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.next-card:hover {
+  background: rgba(255,255,255,0.05);
+  border-color: rgba(45,232,168,0.2);
+  transform: translateY(-2px);
+}
+.next-card:hover::before { opacity: 1; }
+.next-card-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: rgba(45,232,168,0.7);
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.next-card-title {
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.next-card.prev { text-align: left; }
+.next-card.next { text-align: right; }
+
+/* Ecosystem row */
+.ecosystem-row {
+  background: #0B1226;
+  padding: 40px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  position: relative;
+  overflow: hidden;
+}
+.ecosystem-row::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(45,232,168,0.3) 20%, rgba(139,92,246,0.3) 80%, transparent 100%);
+}
+.ecosystem-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: flex; flex-direction: column; align-items: center;
+  position: relative; z-index: 1;
+}
+.ecosystem-links { display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap; }
+.ecosystem-links a { color: rgba(255,255,255,0.85); font-size: 17px; font-weight: 500; text-decoration: none; transition: color 0.2s; }
+.ecosystem-links a:hover { color: #2DE8A8; }
+.ecosystem-separator { color: rgba(255,255,255,0.2); font-size: 14px; }
+.ecosystem-signature { display: inline-flex; align-items: center; gap: 14px; margin-top: 22px; }
+.ecosystem-signature-line { width: 60px; height: 1px; }
+.ecosystem-signature-line.left { background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.15) 100%); }
+.ecosystem-signature-line.right { background: linear-gradient(270deg, transparent 0%, rgba(255,255,255,0.15) 100%); }
+.ecosystem-signature-text {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+/* Footer */
+footer { background: #0B1226; padding: 50px 40px 30px; }
+.footer-main {
+  max-width: 1100px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.2fr;
+  gap: 40px; margin-bottom: 30px;
+}
+.footer-col { display: flex; flex-direction: column; gap: 8px; }
+.footer-col strong { color: white; font-weight: 700; margin-bottom: 6px; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; }
+.footer-col p { color: rgba(255,255,255,0.55); font-size: 13.5px; line-height: 1.6; margin: 0; }
+.footer-col a { color: rgba(255,255,255,0.55); font-size: 13.5px; text-decoration: none; padding: 2px 0; transition: color 0.15s; }
+.footer-col a:hover { color: white; }
+.footer-logo { display: flex; align-items: center; gap: 11px; margin-bottom: 12px; }
+.footer-logo-circle { width: 36px; height: 36px; background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%); color: #0B1226; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; }
+.footer-logo-text { color: white; font-weight: 800; font-size: 19px; }
+.footer-bottom {
+  max-width: 1100px; margin: 0 auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  display: flex; justify-content: space-between;
+  font-size: 11px; color: rgba(255,255,255,0.4);
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 960px) {
+  .nav-links a:not(.active) { display: none; }
+  nav { padding: 14px 20px; gap: 20px; }
+  .article-hero, article, .next-nav { padding-left: 20px; padding-right: 20px; }
+  .breadcrumb { padding: 16px 20px; }
+  .facts { grid-template-columns: 1fr; }
+  .next-nav .inner { grid-template-columns: 1fr; }
+  .footer-main { grid-template-columns: 1fr 1fr; gap: 30px; }
+}
+@media (max-width: 560px) {
+  .footer-main { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+}
+
+
+/* NAV DROPDOWN */
+.nav-dropdown {
+  position: relative;
+  display: inline-block;
+}
+.nav-dropdown-trigger {
+  background: none; border: none; cursor: pointer; padding: 0;
+  color: rgba(255,255,255,0.65);
+  font-size: 14px; font-weight: 500; font-family: inherit;
+  display: flex; align-items: center; gap: 4px;
+  transition: color 0.15s;
+}
+.nav-dropdown-trigger:hover { color: white; }
+.nav-dropdown-menu {
+  position: absolute; top: 100%; left: -16px; margin-top: 10px;
+  background: #0F1832; border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 14px; padding: 8px; min-width: 280px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+  opacity: 0; visibility: hidden; transform: translateY(-8px);
+  transition: all 0.2s ease; z-index: 60;
+}
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
+  opacity: 1; visibility: visible; transform: translateY(0);
+}
+.nav-dropdown-item {
+  display: flex; flex-direction: column; padding: 12px 14px;
+  border-radius: 10px; text-decoration: none; transition: background 0.12s;
+}
+.nav-dropdown-item:hover { background: #0B1226; }
+.nav-dropdown-item strong { color: white; font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+.nav-dropdown-item span { color: rgba(255,255,255,0.55); font-size: 12.5px; }
+.nav-ai-indeks {
+  background: rgba(45,232,168,0.06); border: 1.5px solid #5FE388;
+  color: #2DE8A8 !important; padding: 8px 16px; border-radius: 10px;
+  text-decoration: none; font-weight: 700; font-size: 13px;
+  letter-spacing: 0.02em; font-family: 'JetBrains Mono', monospace;
+  transition: all 0.15s;
+}
+.nav-ai-indeks:hover {
+  background: linear-gradient(135deg, #22D3EE 0%, #2DE8A8 100%);
+  color: #0B1226 !important; border-color: #2DE8A8;
+}
+.footer-tags { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.footer-tag {
+  background: rgba(255,255,255,0.05); color: rgba(255,255,255,0.7);
+  padding: 4px 10px; border-radius: 100px;
+  font-size: 11.5px; font-weight: 600; letter-spacing: 0.02em;
+}
+.footer-tag-ai {
+  background: rgba(45,232,168,0.1); color: #2DE8A8;
+  border: 1px solid rgba(45,232,168,0.3);
+}
+.footer-ai-link {
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 12.5px !important; color: rgba(45,232,168,0.7) !important;
+  position: relative; padding-left: 14px !important;
+}
+.footer-ai-link::before { content: '↗'; position: absolute; left: 0; top: 2px; font-size: 12px; }
+.footer-ai-link:hover { color: #2DE8A8 !important; }
+.footer-col-ai strong { color: #2DE8A8; }
+.footer-col p a { color: rgba(255,255,255,0.55); text-decoration: none; }
+.footer-col p a:hover { color: white; }
+
+/* HERO */
+section.hero {
+  padding: 80px 40px 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+section.hero::before {
+  content: '';
+  position: absolute;
+  top: -20%; left: 50%;
+  transform: translateX(-50%);
+  width: 900px; height: 600px;
+  background: radial-gradient(ellipse, rgba(45,232,168,0.12) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero-inner { max-width: 900px; margin: 0 auto; position: relative; z-index: 1; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-radius: 100px;
+  background: rgba(45,232,168,0.08); border: 1px solid rgba(45,232,168,0.25);
+  font-family: 'JetBrains Mono', monospace; font-size: 11px;
+  color: #2DE8A8; letter-spacing: 0.12em; font-weight: 700;
+  margin-bottom: 28px;
+}
+.hero-badge-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: #2DE8A8; box-shadow: 0 0 8px #2DE8A8;
+}
+section.hero h1 {
+  font-size: clamp(42px, 7vw, 78px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  margin-bottom: 26px;
+}
+section.hero h1 .line {
+  display: block;
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 50%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+section.hero p.lede {
+  font-size: clamp(17px, 2.2vw, 21px);
+  color: rgba(255,255,255,0.65);
+  line-height: 1.55;
+  max-width: 680px;
+  margin: 0 auto 36px;
+}
+.hero-cta-row {
+  display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+}
+.hero-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 14px 28px; border-radius: 100px;
+  font-size: 15px; font-weight: 700; text-decoration: none;
+  transition: all 0.2s;
+}
+.hero-cta-primary {
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
+  color: #0B1226;
+}
+.hero-cta-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(45,232,168,0.25); }
+.hero-cta-secondary {
+  background: rgba(255,255,255,0.05);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+.hero-cta-secondary:hover { background: rgba(255,255,255,0.08); }
+
+/* STATS */
+.stats-row {
+  background: #0B1226; padding: 40px;
+  border-top: 1px solid rgba(45,232,168,0.15);
+  border-bottom: 1px solid rgba(45,232,168,0.15);
+  position: relative; overflow: hidden;
+}
+.stats-row::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(45,232,168,0.5) 50%, transparent 100%);
+}
+.stats-grid {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+  gap: 0; text-align: center; position: relative; z-index: 1;
+}
+.stat-item { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.stat-big {
+  font-size: clamp(32px, 4.5vw, 44px); font-weight: 800;
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  letter-spacing: -0.035em; line-height: 1;
+  display: inline-flex; align-items: baseline;
+}
+.stat-aeo {
+  background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+.stat-plus, .stat-percent, .stat-unit { font-size: 0.6em; font-weight: 700; margin-left: 2px; }
+.stat-label {
+  color: rgba(255,255,255,0.45); font-family: 'JetBrains Mono', monospace;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.15em; margin-top: 10px;
+}
+.stat-divider {
+  width: 1px; height: 40px;
+  background: linear-gradient(180deg, transparent 0%, rgba(255,255,255,0.1) 50%, transparent 100%);
+  align-self: center;
+}
+@media (max-width: 720px) {
+  .stats-grid { grid-template-columns: 1fr 1fr; gap: 24px 0; }
+  .stat-divider { display: none; }
+}
+
+/* SECTIONS GENERIC */
+section {
+  padding: 70px 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+section .inner { max-width: 1100px; margin: 0 auto; }
+section h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800; letter-spacing: -0.03em;
+  line-height: 1.1; margin-bottom: 14px;
+}
+section p.lede {
+  font-size: 17px; color: rgba(255,255,255,0.65);
+  line-height: 1.7; max-width: 700px; margin-bottom: 30px;
+}
+.section-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 5px 12px;
+  background: rgba(45,232,168,0.08); border: 1px solid rgba(45,232,168,0.2);
+  border-radius: 100px; margin-bottom: 18px;
+  font-family: 'JetBrains Mono', monospace; font-size: 10.5px;
+  color: #2DE8A8; letter-spacing: 0.12em; font-weight: 700;
+}
+.section-pill-dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: #2DE8A8; box-shadow: 0 0 6px #2DE8A8;
+}
+
+/* TOC */
+.toc {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+  background: #0F1832; border-radius: 16px; padding: 16px;
+  margin-top: 30px;
+}
+.toc-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 14px; border-radius: 10px;
+  color: rgba(255,255,255,0.75); text-decoration: none;
+  font-size: 14px; transition: all 0.15s;
+}
+.toc-item:hover { background: rgba(255,255,255,0.04); color: white; }
+.toc-num {
+  font-family: 'JetBrains Mono', monospace; font-size: 11px;
+  color: rgba(255,255,255,0.35); font-weight: 700;
+  min-width: 20px;
+}
+@media (max-width: 860px) { .toc { grid-template-columns: 1fr; } }
+
+/* PLATTFORM CARDS */
+.tool-cards {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+  margin-top: 30px;
+}
+.tool-card {
+  background: #0F1832; border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px; padding: 26px;
+  transition: all 0.2s; position: relative; overflow: hidden;
+  text-decoration: none; color: inherit;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.tool-card::before {
+  content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(45,232,168,0.4) 50%, transparent 100%);
+  opacity: 0; transition: opacity 0.2s;
+}
+.tool-card:hover {
+  border-color: rgba(45,232,168,0.2); transform: translateY(-2px);
+}
+.tool-card:hover::before { opacity: 1; }
+.tool-card-header {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+}
+.tool-card-name {
+  font-size: 22px; font-weight: 800; letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+.tool-card-price {
+  font-family: 'JetBrains Mono', monospace; font-size: 11px;
+  color: rgba(255,255,255,0.5); letter-spacing: 0.05em;
+}
+.tool-card-desc {
+  color: rgba(255,255,255,0.7); font-size: 14.5px; line-height: 1.6;
+  margin: 0;
+}
+.tool-card-link {
+  margin-top: auto; padding-top: 10px;
+  font-family: 'JetBrains Mono', monospace; font-size: 12px;
+  color: #2DE8A8; letter-spacing: 0.05em; font-weight: 600;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+@media (max-width: 720px) { .tool-cards { grid-template-columns: 1fr; } }
+
+/* SAMMENLIGNINGSTABELL */
+.comparison-table {
+  margin-top: 30px; background: #0F1832;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px; overflow: hidden;
+}
+.comparison-table table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.comparison-table th {
+  text-align: left; padding: 14px 18px;
+  background: rgba(0,0,0,0.2);
+  color: rgba(255,255,255,0.6); font-weight: 700;
+  font-family: 'JetBrains Mono', monospace; font-size: 10.5px;
+  letter-spacing: 0.1em; border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.comparison-table td {
+  padding: 14px 18px; color: rgba(255,255,255,0.75);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.comparison-table td:first-child { color: white; font-weight: 600; }
+.comparison-table tr:last-child td { border-bottom: none; }
+.comparison-table tr:hover td { background: rgba(255,255,255,0.02); }
+.check-yes { color: #2DE8A8; font-weight: 700; }
+.check-no { color: rgba(255,255,255,0.3); }
+.check-partial { color: #FCA5A5; }
+
+/* FAQ */
+.faq-list { margin-top: 30px; display: flex; flex-direction: column; gap: 8px; }
+.faq-item {
+  background: #0F1832; border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 14px; overflow: hidden;
+}
+.faq-q {
+  padding: 18px 22px; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+  font-weight: 600; font-size: 15.5px; color: white;
+  user-select: none;
+}
+.faq-q::after {
+  content: '+'; font-size: 22px; color: rgba(255,255,255,0.5);
+  font-weight: 300; transition: transform 0.2s;
+}
+.faq-item.open .faq-q::after { transform: rotate(45deg); }
+.faq-a {
+  padding: 0 22px; max-height: 0; overflow: hidden;
+  transition: all 0.3s; color: rgba(255,255,255,0.7); font-size: 14.5px; line-height: 1.7;
+}
+.faq-item.open .faq-a { padding: 0 22px 20px; max-height: 500px; }
+
+/* CASE CARDS */
+.case-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 14px; margin-top: 24px;
+}
+.case-card {
+  background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px; padding: 24px;
+  transition: all 0.2s; position: relative; overflow: hidden;
+}
+.case-card::before {
+  content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(45,232,168,0.4) 50%, transparent 100%);
+  opacity: 0; transition: opacity 0.2s;
+}
+.case-card:hover {
+  background: rgba(255,255,255,0.05); border-color: rgba(45,232,168,0.2);
+  transform: translateY(-2px);
+}
+.case-card:hover::before { opacity: 1; }
+.case-domain {
+  font-family: 'JetBrains Mono', monospace; font-size: 17px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  margin-bottom: 4px; letter-spacing: -0.02em;
+}
+.case-desc {
+  color: rgba(255,255,255,0.55); font-size: 12.5px; margin-bottom: 14px;
+}
+.case-stack { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px; }
+.case-tag {
+  font-family: 'JetBrains Mono', monospace; font-size: 10px;
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.65); padding: 3px 8px;
+  border-radius: 100px; font-weight: 600;
+}
+.case-metric {
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding-top: 12px; font-size: 12.5px; color: rgba(255,255,255,0.65);
+}
+.case-metric strong { color: white; font-family: 'JetBrains Mono', monospace; font-weight: 700; }
+
+/* GLOSSARY */
+.glossary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 24px; }
+.glossary-item {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 10px; padding: 16px 20px;
+  transition: all 0.2s;
+}
+.glossary-item:hover {
+  background: rgba(255,255,255,0.05);
+  border-color: rgba(45,232,168,0.2);
+}
+.glossary-term {
+  font-family: 'JetBrains Mono', monospace; color: #2DE8A8;
+  font-weight: 700; font-size: 13px; margin-bottom: 4px;
+}
+.glossary-def {
+  color: rgba(255,255,255,0.7); font-size: 13px; line-height: 1.55; margin: 0;
+}
+@media (max-width: 720px) {
+  .case-grid { grid-template-columns: 1fr; }
+  .glossary { grid-template-columns: 1fr; }
+  section { padding: 50px 20px; }
+}
+
+/* CODE BLOCKS */
+pre.code-block {
+  background: #0A0F1F !important;
+  border: 1px solid rgba(45,232,168,0.15);
+  border-radius: 12px; padding: 20px 24px;
+  overflow-x: auto; margin: 16px 0 24px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px; line-height: 1.7;
+  color: rgba(255,255,255,0.85); position: relative;
+}
+pre.code-block::before {
+  content: attr(data-lang); position: absolute;
+  top: 12px; right: 16px; font-size: 10px;
+  color: rgba(45,232,168,0.6); letter-spacing: 0.1em; font-weight: 700;
+}
+pre.code-block .kw { color: #C084FC; }
+pre.code-block .str { color: #2DE8A8; }
+pre.code-block .com { color: rgba(255,255,255,0.4); font-style: italic; }
+pre.code-block .tag { color: #22D3EE; }
+pre.code-block .attr { color: #FCA5A5; }
+code.inline {
+  background: rgba(45,232,168,0.08); border: 1px solid rgba(45,232,168,0.15);
+  border-radius: 5px; padding: 2px 6px;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.88em; color: #2DE8A8;
+}
+
+</style>
+</head>
+<body>
+
+<div class="progress-stripe"><div class="progress-fill" id="progressFill"></div></div>
+
+<nav>
+  <a href="/" class="logo" style="text-decoration: none; color: inherit;">
+    <div class="logo-circle">AI</div>
+    AINETTBUTIKK
+  </a>
+  <div class="nav-links">
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+        Plattformer
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="none" style="margin-left: 2px;"><path d="M2 3.5L5 6.5L8 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-dropdown-menu">
+        <a href="/plattform/shopify/" class="nav-dropdown-item">
+          <strong>Shopify</strong>
+          <span>Markedsleder for SMB-nettbutikker</span>
+        </a>
+        <a href="/plattform/woocommerce/" class="nav-dropdown-item">
+          <strong>WooCommerce</strong>
+          <span>Fleksibel plugin for WordPress</span>
+        </a>
+        <a href="/plattform/squarespace/" class="nav-dropdown-item">
+          <strong>Squarespace Commerce</strong>
+          <span>Design-førende alt-i-ett</span>
+        </a>
+        <a href="/plattform/wix/" class="nav-dropdown-item">
+          <strong>Wix eCommerce</strong>
+          <span>Drag-and-drop for nybegynnere</span>
+        </a>
+        <a href="/plattform/bigcommerce/" class="nav-dropdown-item">
+          <strong>BigCommerce</strong>
+          <span>Enterprise SaaS-alternativet</span>
+        </a>
+        <a href="/plattform/custom/" class="nav-dropdown-item">
+          <strong>Custom AI-bygd</strong>
+          <span>Next.js + Stripe uten lock-in</span>
+        </a>
+        <a href="/plattform/shopify-lite/" class="nav-dropdown-item">
+          <strong>Shopify Lite</strong>
+          <span>Kjøpsknapp for eksisterende sider</span>
+        </a>
+        <a href="/plattform/medusa/" class="nav-dropdown-item">
+          <strong>Medusa</strong>
+          <span>Open-source headless alternativ</span>
+        </a>
+      </div>
+    </div>
+    <div class="nav-dropdown">
+      <button class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+        Drift
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="none" style="margin-left: 2px;"><path d="M2 3.5L5 6.5L8 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-dropdown-menu">
+        <a href="/betaling/" class="nav-dropdown-item">
+          <strong>Betaling</strong>
+          <span>Vipps, Klarna, Stripe, PayPal</span>
+        </a>
+        <a href="/frakt/" class="nav-dropdown-item">
+          <strong>Frakt</strong>
+          <span>Bring, Posten, PostNord, Helthjem</span>
+        </a>
+        <a href="/regnskap/" class="nav-dropdown-item">
+          <strong>Regnskap</strong>
+          <span>Fiken, Tripletex, Visma integrasjon</span>
+        </a>
+        <a href="/produkter/" class="nav-dropdown-item">
+          <strong>Produkter</strong>
+          <span>Kategorier, varianter, lager</span>
+        </a>
+        <a href="/markedsforing/" class="nav-dropdown-item">
+          <strong>Markedsføring</strong>
+          <span>Meta Ads, Google Ads, SEO</span>
+        </a>
+        <a href="/drift/" class="nav-dropdown-item">
+          <strong>Drift</strong>
+          <span>Returer, kundeservice, chat</span>
+        </a>
+      </div>
+    </div>
+    <a href="/juridisk/">Juridisk</a>
+    <a href="#case-studies">Cases</a>
+    <a href="#faq">FAQ</a>
+    <a href="#ordliste" class="nav-ai-indeks">Ordliste</a>
+  </div>
+  <a href="#oversikt" class="nav-cta">Start her →</a>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      OPPDATERT 24. APRIL 2026 · 16 000+ ORD
+    </div>
+    <h1>
+      <span class="line">Den ultimate</span>
+      <span class="line">kunnskapssiden</span>
+      <span class="line">om AI-nettbutikker.</span>
+    </h1>
+    <p class="lede">Alt du trenger å vite for å bygge, drifte og skalere en nettbutikk i Norge i 2026. 8 plattformer sammenlignet, 7 driftsområder, 16 000 ord, null affiliate.</p>
+    <div class="hero-cta-row">
+      <a href="#oversikt" class="hero-cta hero-cta-primary">Start lesingen →</a>
+      <a href="/plattform/shopify/" class="hero-cta hero-cta-secondary">Gå direkte til Shopify</a>
+    </div>
+  </div>
+</section>
+
+
+<div class="stats-row">
+  <div class="stats-grid">
+    <div class="stat-item">
+      <div class="stat-big">8<span class="stat-plus">+</span></div>
+      <div class="stat-label">PLATTFORMER 2026</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-big">4<span class="stat-unit">M</span></div>
+      <div class="stat-label">VIPPS-BRUKERE I NORGE</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-big">38<span class="stat-percent">%</span></div>
+      <div class="stat-label">WOO-ANDEL GLOBALT</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-big stat-aeo">99<span class="stat-unit">kr</span></div>
+      <div class="stat-label">MIN KOSTNAD FOR START</div>
+    </div>
+  </div>
+</div>
+
+
+<section id="oversikt">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>INNHOLDSFORTEGNELSE</div>
+    <h2>Alt som dekkes her</h2>
+    <p class="lede">20 seksjoner fordelt på plattformer, drift, markedsføring og juridisk. Sidene er bygget for å leses i rekkefølge eller hoppes i.</p>
+
+    <div class="toc">
+      <a href="/plattform/shopify/" class="toc-item"><span class="toc-num">01</span><span>Shopify</span></a>
+      <a href="/plattform/woocommerce/" class="toc-item"><span class="toc-num">02</span><span>WooCommerce</span></a>
+      <a href="/plattform/squarespace/" class="toc-item"><span class="toc-num">03</span><span>Squarespace</span></a>
+      <a href="/plattform/wix/" class="toc-item"><span class="toc-num">04</span><span>Wix eCommerce</span></a>
+      <a href="/plattform/bigcommerce/" class="toc-item"><span class="toc-num">05</span><span>BigCommerce</span></a>
+      <a href="/plattform/custom/" class="toc-item"><span class="toc-num">06</span><span>Custom AI-bygd</span></a>
+      <a href="/plattform/shopify-lite/" class="toc-item"><span class="toc-num">07</span><span>Shopify Lite</span></a>
+      <a href="/plattform/medusa/" class="toc-item"><span class="toc-num">08</span><span>Medusa</span></a>
+      <a href="/betaling/" class="toc-item"><span class="toc-num">09</span><span>Betaling</span></a>
+      <a href="/frakt/" class="toc-item"><span class="toc-num">10</span><span>Frakt</span></a>
+      <a href="/regnskap/" class="toc-item"><span class="toc-num">11</span><span>Regnskap</span></a>
+      <a href="/produkter/" class="toc-item"><span class="toc-num">12</span><span>Produkter</span></a>
+      <a href="/markedsforing/" class="toc-item"><span class="toc-num">13</span><span>Markedsføring</span></a>
+      <a href="/drift/" class="toc-item"><span class="toc-num">14</span><span>Drift</span></a>
+      <a href="/juridisk/" class="toc-item"><span class="toc-num">15</span><span>Juridisk</span></a>
+      <a href="#valg-plattform" class="toc-item"><span class="toc-num">16</span><span>Hvordan velge plattform</span></a>
+      <a href="#kostnader" class="toc-item"><span class="toc-num">17</span><span>Reelle kostnader</span></a>
+      <a href="#case-studies" class="toc-item"><span class="toc-num">18</span><span>Case studies</span></a>
+      <a href="#faq" class="toc-item"><span class="toc-num">19</span><span>FAQ</span></a>
+      <a href="#ordliste" class="toc-item"><span class="toc-num">20</span><span>Ordliste</span></a>
+    </div>
+  </div>
+</section>
+
+
+<section id="plattformer">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>PLATTFORMER 2026</div>
+    <h2>De 8 mest aktuelle plattformene</h2>
+    <p class="lede">Nettbutikk-markedet i 2026 er dominert av to giganter (Shopify og WooCommerce) med 64 prosent markedsandel sammen. Men for norske bedrifter er det ofte andre plattformer som passer bedre. Her er alle dine valg.</p>
+
+    <div class="tool-cards">
+
+      <a href="/plattform/shopify/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Shopify</div>
+          <div class="tool-card-price">FRA 290 KR/MND</div>
+        </div>
+        <p class="tool-card-desc">Markedsleder for SMB. All-in-one SaaS med Shopify Payments, innebygd Vipps-støtte via app, og 8000+ apper i App Store.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/plattform/woocommerce/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">WooCommerce</div>
+          <div class="tool-card-price">GRATIS + HOSTING</div>
+        </div>
+        <p class="tool-card-desc">Open-source plugin for WordPress. Full kontroll over kode, URL-struktur og data. 36 prosent markedsandel globalt.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/plattform/squarespace/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Squarespace</div>
+          <div class="tool-card-price">FRA 250 KR/MND</div>
+        </div>
+        <p class="tool-card-desc">Design-førende alt-i-ett. Vakre maler, enklere enn Shopify, men færre avanserte e-handelsfunksjoner.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/plattform/wix/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Wix eCommerce</div>
+          <div class="tool-card-price">FRA 270 KR/MND</div>
+        </div>
+        <p class="tool-card-desc">Drag-and-drop for nybegynnere. AI-drevet sidebygger (Wix ADI). Best for deg som vil unngå all kode.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/plattform/bigcommerce/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">BigCommerce</div>
+          <div class="tool-card-price">FRA 390 KR/MND</div>
+        </div>
+        <p class="tool-card-desc">Enterprise SaaS-alternativet til Shopify. Ingen transaksjonsgebyrer. Best for butikker med 10M+ kr omsetning.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/plattform/custom/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Custom AI-bygd</div>
+          <div class="tool-card-price">FRA 250 KR/MND</div>
+        </div>
+        <p class="tool-card-desc">Next.js + Stripe, bygget med Claude eller Cursor. Full kontroll, ingen lock-in, perfekt for unike produkter.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/plattform/shopify-lite/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Shopify Lite</div>
+          <div class="tool-card-price">190 KR/MND</div>
+        </div>
+        <p class="tool-card-desc">Kjøpsknapp for eksisterende nettsider. Du beholder WordPress eller statisk side, Shopify håndterer salg.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/plattform/medusa/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Medusa</div>
+          <div class="tool-card-price">GRATIS + HOSTING</div>
+        </div>
+        <p class="tool-card-desc">Open-source headless alternativ til Shopify. Node.js backend, bruk hvilket frontend du vil. Fremtidens stack.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+    </div>
+
+    <div style="margin-top: 40px;">
+      <h3 style="font-size: 22px; margin-bottom: 14px;">Rask sammenligning</h3>
+      <div class="comparison-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Plattform</th>
+              <th>Pris</th>
+              <th>Tekniske krav</th>
+              <th>Vipps-støtte</th>
+              <th>Best for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Shopify</td>
+              <td>290-3000 kr/mnd</td>
+              <td>Lav</td>
+              <td><span class="check-yes">Ja (app)</span></td>
+              <td>De fleste SMB-er</td>
+            </tr>
+            <tr>
+              <td>WooCommerce</td>
+              <td>150-600 kr/mnd</td>
+              <td>Middels</td>
+              <td><span class="check-yes">Ja (offisiell)</span></td>
+              <td>Tekniske team</td>
+            </tr>
+            <tr>
+              <td>Squarespace</td>
+              <td>250-540 kr/mnd</td>
+              <td>Lav</td>
+              <td><span class="check-no">Nei</span></td>
+              <td>Design-fokusert</td>
+            </tr>
+            <tr>
+              <td>Wix eCommerce</td>
+              <td>270-490 kr/mnd</td>
+              <td>Lav</td>
+              <td><span class="check-partial">Begrenset</span></td>
+              <td>Nybegynnere</td>
+            </tr>
+            <tr>
+              <td>BigCommerce</td>
+              <td>390-4000 kr/mnd</td>
+              <td>Middels</td>
+              <td><span class="check-partial">Via partner</span></td>
+              <td>Enterprise</td>
+            </tr>
+            <tr>
+              <td>Custom AI-bygd</td>
+              <td>0-250 kr/mnd</td>
+              <td>Høy</td>
+              <td><span class="check-yes">Ja (API)</span></td>
+              <td>Unike behov</td>
+            </tr>
+            <tr>
+              <td>Shopify Lite</td>
+              <td>190 kr/mnd</td>
+              <td>Lav</td>
+              <td><span class="check-yes">Ja (app)</span></td>
+              <td>Blogg+nettbutikk</td>
+            </tr>
+            <tr>
+              <td>Medusa</td>
+              <td>200-400 kr/mnd</td>
+              <td>Svært høy</td>
+              <td><span class="check-yes">Ja (API)</span></td>
+              <td>Utviklerteam</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="valg-plattform">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>BESLUTNINGSGUIDE</div>
+    <h2>Hvordan velge riktig plattform</h2>
+    <p class="lede">Valget av plattform er én av de viktigste beslutningene i hele nettbutikken. Feil plattform koster titusenvis i migreringstid og gjentatt utvikling. Her er beslutningstreet som fungerer for 95 prosent av norske bedrifter.</p>
+
+    <h3 style="font-size: 22px; margin-top: 30px;">Hvis du er teknisk nybegynner</h3>
+    <p style="color: rgba(255,255,255,0.75);">Velg <strong style="color: white;">Shopify</strong> eller <strong style="color: white;">Squarespace</strong>. Begge håndterer alt det tekniske for deg. Shopify er bedre for rene nettbutikker. Squarespace er bedre hvis du også vil ha en vakker merkevareside med mye innhold.</p>
+
+    <h3 style="font-size: 22px; margin-top: 24px;">Hvis du har WordPress fra før</h3>
+    <p style="color: rgba(255,255,255,0.75);">Velg <strong style="color: white;">WooCommerce</strong>. Du beholder hele innholdet og SEO-fundamentet ditt, og legger bare på nettbutikk-funksjonalitet. Billigere enn Shopify i det lange løp.</p>
+
+    <h3 style="font-size: 22px; margin-top: 24px;">Hvis du er utvikler eller har utviklerteam</h3>
+    <p style="color: rgba(255,255,255,0.75);">Vurder <strong style="color: white;">Custom AI-bygd</strong> med Next.js og Stripe, eller <strong style="color: white;">Medusa</strong> for headless-approach. Null lock-in, full kontroll, lave driftskostnader.</p>
+
+    <h3 style="font-size: 22px; margin-top: 24px;">Hvis du allerede har mye trafikk på bloggen</h3>
+    <p style="color: rgba(255,255,255,0.75);">Start med <strong style="color: white;">Shopify Lite</strong>. Du beholder eksisterende nettside som er, og legger til en kjøpsknapp for 190 kr per måned. Test om folk faktisk kjøper før du bygger en komplett butikk.</p>
+
+    <h3 style="font-size: 22px; margin-top: 24px;">Hvis du har planer om 10M+ kr årlig omsetning</h3>
+    <p style="color: rgba(255,255,255,0.75);">Vurder <strong style="color: white;">Shopify Plus</strong> eller <strong style="color: white;">BigCommerce Enterprise</strong>. Begge har tilpassede enterprise-kontrakter, dedikert support, og ingen transaksjonsgebyrer på høyere planer.</p>
+
+    <h3 style="font-size: 22px; margin-top: 24px;">Vanligste feilvalg i 2026</h3>
+    <ul style="color: rgba(255,255,255,0.75); line-height: 1.8; margin-left: 20px;">
+      <li><strong style="color: white;">Wix</strong> for seriøse nettbutikker — funksjonaliteten er for begrenset, migrering senere blir smertefullt</li>
+      <li><strong style="color: white;">Shopify</strong> for eksisterende WordPress-side — du mister all eksisterende SEO, heller bruk WooCommerce eller Shopify Lite</li>
+      <li><strong style="color: white;">WooCommerce</strong> for ikke-tekniske eiere — vedlikehold, sikkerhet og plugin-konflikter blir fort en heltidsjobb</li>
+      <li><strong style="color: white;">Medusa</strong> uten utviklerressurser — fremtiden, men krever serverkompetanse</li>
+    </ul>
+  </div>
+</section>
+
+
+<section id="kostnader">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>ÆRLIG PRISING</div>
+    <h2>Reelle kostnader for norsk nettbutikk</h2>
+    <p class="lede">Plattform-prisen er bare toppen av isfjellet. Her er de fullstendige kostnadene du må regne med for å drifte en nettbutikk i Norge i 2026. Tall er per år, for en middels SMB-nettbutikk med 20-100 produkter og 500K-2M kr årlig omsetning.</p>
+
+    <div class="comparison-table" style="margin-top: 30px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Kostnadstype</th>
+            <th>Shopify</th>
+            <th>WooCommerce</th>
+            <th>Custom (AI-bygd)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Plattform-lisens</td>
+            <td>4000-36000 kr</td>
+            <td>0 kr</td>
+            <td>0 kr</td>
+          </tr>
+          <tr>
+            <td>Hosting</td>
+            <td>Inkludert</td>
+            <td>2000-6000 kr</td>
+            <td>0-2400 kr</td>
+          </tr>
+          <tr>
+            <td>Domene (.no)</td>
+            <td>149 kr</td>
+            <td>149 kr</td>
+            <td>149 kr</td>
+          </tr>
+          <tr>
+            <td>Betalingsgebyrer (1M omsetning)</td>
+            <td>15000-25000 kr</td>
+            <td>15000-25000 kr</td>
+            <td>15000-25000 kr</td>
+          </tr>
+          <tr>
+            <td>Apper/plugins</td>
+            <td>6000-24000 kr</td>
+            <td>2000-12000 kr</td>
+            <td>0-3000 kr</td>
+          </tr>
+          <tr>
+            <td>Tema/design</td>
+            <td>0-3000 kr</td>
+            <td>500-2500 kr</td>
+            <td>0 kr (AI-generert)</td>
+          </tr>
+          <tr>
+            <td>Vedlikehold/utvikling</td>
+            <td>0-10000 kr</td>
+            <td>5000-25000 kr</td>
+            <td>2000-10000 kr</td>
+          </tr>
+          <tr>
+            <td><strong>Totalt år 1</strong></td>
+            <td><strong>25149-98149 kr</strong></td>
+            <td><strong>24649-70649 kr</strong></td>
+            <td><strong>17149-40549 kr</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-size: 22px; margin-top: 40px;">Viktige observasjoner</h3>
+    <ul style="color: rgba(255,255,255,0.75); line-height: 1.8; margin-left: 20px;">
+      <li><strong style="color: white;">Betalingsgebyrer er den største variabelen.</strong> Vipps: 1,49-2,49 prosent. Stripe: 1,75 prosent + 1,50 kr. Klarna: 2,5 prosent. Regn med 2-3 prosent av omsetning totalt.</li>
+      <li><strong style="color: white;">Shopify-transaksjonsgebyr overføres.</strong> Bruker du tredjeparts gateway (f.eks. Klarna), belaster Shopify 0,5-2 prosent ekstra. Bruk Shopify Payments for å unngå dette.</li>
+      <li><strong style="color: white;">WooCommerce-hostingprisen varierer.</strong> Shared hosting fra 59 kr/mnd fungerer for under 100 produkter. Ved vekst trenger du VPS (200-500 kr/mnd) eller managed WP-hosting som Kinsta (1500+ kr/mnd).</li>
+      <li><strong style="color: white;">Custom AI-bygd sparer mest.</strong> Men krever teknisk kompetanse. Forvent 40-100 timer initial utvikling hvis du gjør det selv.</li>
+    </ul>
+
+    <h3 style="font-size: 22px; margin-top: 30px;">Ekstrakostnader få nevner</h3>
+    <ul style="color: rgba(255,255,255,0.75); line-height: 1.8; margin-left: 20px;">
+      <li><strong style="color: white;">Fotografering:</strong> 3000-15000 kr for 20-50 produkter (profesjonell), eller null hvis du bruker iPhone og AI-redigering</li>
+      <li><strong style="color: white;">Regnskap:</strong> Fiken fra 169 kr/mnd, Tripletex fra 290 kr/mnd</li>
+      <li><strong style="color: white;">Markedsføring:</strong> Meta Ads og Google Ads minimum 3000 kr/mnd for å få målbare resultater</li>
+      <li><strong style="color: white;">E-postmarkedsføring:</strong> Mailchimp gratis under 500 abonnenter, Klaviyo fra 200 kr/mnd</li>
+      <li><strong style="color: white;">Lager og frakt:</strong> Hvis du sender selv, regn 200-500 kr/mnd for emballasje og returadresse</li>
+      <li><strong style="color: white;">Kundeservice:</strong> Intercom fra 450 kr/mnd, eller bruk gratis Crisp eller innebygd i plattformen</li>
+    </ul>
+  </div>
+</section>
+
+
+
+<section id="drift-oversikt">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>DRIFT OG TEMA</div>
+    <h2>7 driftsområder du må beherske</h2>
+    <p class="lede">Nettbutikken er ikke ferdig når plattformen er satt opp. Her er de syv områdene som bestemmer om bedriften din blir lønnsom eller ikke. Hver har egen dypdykk-underside.</p>
+
+    <div class="tool-cards">
+
+      <a href="/betaling/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Betaling</div>
+          <div class="tool-card-price">1,49-2,5% GEBYR</div>
+        </div>
+        <p class="tool-card-desc">Vipps (4M brukere i Norge), Klarna (BNPL dominerende), Stripe (best for kort), PayPal (internasjonal). Alle priser og integrasjoner.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/frakt/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Frakt</div>
+          <div class="tool-card-price">FRA 79 KR/PAKKE</div>
+        </div>
+        <p class="tool-card-desc">Bring, Posten, PostNord, Helthjem. Integrasjoner med alle store plattformer, pakkeutleveringspunkter i Norge.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/regnskap/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Regnskap</div>
+          <div class="tool-card-price">169-490 KR/MND</div>
+        </div>
+        <p class="tool-card-desc">Fiken, Tripletex, Visma, PowerOffice. Automatisk bokføring av Vipps-transaksjoner, MVA-håndtering, årsoppgjør.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/produkter/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Produkter</div>
+          <div class="tool-card-price">STRATEGI</div>
+        </div>
+        <p class="tool-card-desc">Kategorier, varianter (størrelser/farger), lagerstyring, fotografering, beskrivelser, priser med MVA.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/markedsforing/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Markedsføring</div>
+          <div class="tool-card-price">3K-50K/MND</div>
+        </div>
+        <p class="tool-card-desc">Meta Ads, Google Shopping, TikTok, SEO, e-postmarkedsføring. Hva som faktisk fungerer for norske SMB-er i 2026.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/drift/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Drift</div>
+          <div class="tool-card-price">DAGLIG ARBEID</div>
+        </div>
+        <p class="tool-card-desc">Returer (14 dagers angrerett), kundeservice, chat, FAQ. Hvordan holde fornøyde kunder uten å bruke all tiden din.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+      <a href="/juridisk/" class="tool-card">
+        <div class="tool-card-header">
+          <div class="tool-card-name">Juridisk</div>
+          <div class="tool-card-price">KRITISK</div>
+        </div>
+        <p class="tool-card-desc">MVA-registrering (50K-grense), angrerett, GDPR, forbrukerrett, Brønnøysund. Alt du MÅ ha på plass før lansering.</p>
+        <div class="tool-card-link">LES GUIDE →</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="case-studies" style="background: #0D1530;">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>EKTE EKSEMPLER</div>
+    <h2>Nettbutikker bygget med disse metodene</h2>
+    <p class="lede">Her er noen inspirasjonseksempler fra IT-Firma.no-porteføljen og norske markedet. Alle drives med plattformer og metoder beskrevet på denne siden.</p>
+
+    <div class="case-grid">
+
+      <div class="case-card">
+        <div class="case-domain">klesbutikk.no</div>
+        <div class="case-desc">Geografisk katalog-modell over 1566 klesbutikker på tvers av Norge, med paywall for kontaktdata.</div>
+        <div class="case-stack">
+          <span class="case-tag">Next.js 14</span>
+          <span class="case-tag">Programmatic</span>
+          <span class="case-tag">Vercel</span>
+        </div>
+        <div class="case-metric">
+          <strong>1566</strong> butikker · <strong>357</strong> kommuner dekket
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-domain">vaskemaskin.no</div>
+        <div class="case-desc">Hvitevareportal med produktguider, feilkoder og sammenligninger. 470+ SEO-sider driver trafikk.</div>
+        <div class="case-stack">
+          <span class="case-tag">Next.js 14</span>
+          <span class="case-tag">Affiliate</span>
+          <span class="case-tag">SEO</span>
+        </div>
+        <div class="case-metric">
+          <strong>470+</strong> sider · <strong>10</strong> merker
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-domain">Anbefalt: Shopify-butikk</div>
+        <div class="case-desc">Typisk norsk Shopify-butikk: dark theme, Vipps-integrasjon, Bring-frakt, Fiken regnskap. 20-100 produkter.</div>
+        <div class="case-stack">
+          <span class="case-tag">Shopify</span>
+          <span class="case-tag">Vipps</span>
+          <span class="case-tag">Bring</span>
+        </div>
+        <div class="case-metric">
+          Oppsett: <strong>4-8 timer</strong> · Kostnad: <strong>290 kr/mnd</strong>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-domain">Anbefalt: WooCommerce-butikk</div>
+        <div class="case-desc">Norsk butikk med WordPress fra før: legg på WooCommerce, Vipps-plugin og Bring. Full eierskap.</div>
+        <div class="case-stack">
+          <span class="case-tag">WooCommerce</span>
+          <span class="case-tag">WordPress</span>
+          <span class="case-tag">Kinsta</span>
+        </div>
+        <div class="case-metric">
+          Oppsett: <strong>20-40 timer</strong> · Kostnad: <strong>1500 kr/mnd</strong>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-domain">Anbefalt: Custom AI-bygd</div>
+        <div class="case-desc">Next.js + Stripe + Vipps API. Bygget med Claude på noen timer. Perfekt for unike produkter eller abonnement.</div>
+        <div class="case-stack">
+          <span class="case-tag">Next.js 15</span>
+          <span class="case-tag">Stripe</span>
+          <span class="case-tag">Vercel</span>
+        </div>
+        <div class="case-metric">
+          Oppsett: <strong>10-30 timer</strong> · Kostnad: <strong>250 kr/mnd</strong>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-domain">kunnskapsbase.no</div>
+        <div class="case-desc">Norsk kunnskapsportal med 1978+ artikler. Ikke nettbutikk, men samme tech stack og SEO-prinsipper.</div>
+        <div class="case-stack">
+          <span class="case-tag">Next.js</span>
+          <span class="case-tag">Markdown</span>
+          <span class="case-tag">GA4</span>
+        </div>
+        <div class="case-metric">
+          <strong>1978+</strong> artikler · <strong>22</strong> kategorier
+        </div>
+      </div>
+
+    </div>
+
+    <p style="margin-top: 28px;">Disse er ulike bedrifter med ulike behov. Fellestrekket er rask lansering, lave faste kostnader, og norsk lokalisering (Vipps, Bring, Fiken). Alle kan bygges i løpet av uker — ikke måneder — hvis du velger riktig plattform.</p>
+  </div>
+</section>
+
+
+<section id="faq">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>OFTE STILTE SPØRSMÅL</div>
+    <h2>12 svar på det folk lurer på</h2>
+    <p class="lede">De vanligste spørsmålene fra norske gründere som skal bygge nettbutikk. Klikk på hvert for svar.</p>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <div class="faq-q">Hva koster det å starte nettbutikk i Norge?</div>
+        <div class="faq-a">Minimum: 99 kr for domene + 290 kr/mnd for Shopify = ca 3700 kr første år. Realistisk budsjett for SMB: 20000-40000 kr første år med plattform, apper, fotografi og første markedsføring. Custom AI-bygd kan være billigere (15000 kr) men krever teknisk kompetanse.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Trenger jeg bedrift for å starte nettbutikk?</div>
+        <div class="faq-a">Teknisk: Nei. Du kan starte som enkeltpersonforetak. Men så snart du har omsetning over 50000 kr per år, må du MVA-registrere deg i Merverdiavgiftsregisteret. Mange starter som ENK (enkeltpersonforetak) første år, bytter til AS når det vokser. Registrering tar en uke på altinn.no.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Shopify eller WooCommerce for norske nettbutikker?</div>
+        <div class="faq-a">Shopify er enklere og raskere i gang. WooCommerce er billigere i drift og gir mer kontroll. For 80 prosent av norske SMB-er er Shopify riktig valg fordi tidsbesparelsen er verdt mer enn månedlige 200-300 kr. Hvis du har eksisterende WordPress-side eller tekniske team: WooCommerce.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Må jeg tilby Vipps i nettbutikken min?</div>
+        <div class="faq-a">Nei, men du mister salg hvis du ikke gjør det. Vipps har 4 millioner brukere i Norge (75 prosent av befolkningen). Statistikk viser 15-25 prosent lavere frafallsrate i kassen med Vipps Checkout. Kostnad: 1,49-2,49 prosent per transaksjon, samme som Klarna og kortbetaling.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Hvor lang tid tar det å bygge en nettbutikk?</div>
+        <div class="faq-a">Shopify eller Squarespace: 4-12 timer til du kan lansere. WooCommerce: 20-40 timer inkludert WordPress-oppsett. Custom AI-bygd: 10-30 timer med Claude eller Cursor. Dette er tid til lansering, ikke til perfekt butikk. De fleste trenger 2-3 uker på å finpusse produkter, bilder og markedsføring.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Kan jeg bytte plattform senere?</div>
+        <div class="faq-a">Ja, men det er smertefullt. Migrering Shopify til WooCommerce (eller omvendt) tar 40-100 timer og koster 30000-80000 kr hvis du hyrer inn hjelp. Velg riktig første gang. Custom AI-bygd gir mest fleksibilitet siden du eier all kode.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Trenger jeg profesjonelle produktbilder?</div>
+        <div class="faq-a">Ja, det er den viktigste investeringen etter plattformen. Dårlige bilder dreper konvertering. Men du trenger ikke profesjonelt studio — en god iPhone og naturlig lys + AI-bakgrunner (Photoroom app) gir kvalitet som konkurrerer med proff-fotografering. Budsjett: 3000-15000 kr for 30 produkter profesjonelt, eller 500 kr i apper for DIY.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Hva med MVA og skatt på nettbutikk?</div>
+        <div class="faq-a">Under 50000 kr omsetning per år: ingen MVA. Over 50000 kr: du må MVA-registrere og legge 25 prosent MVA på prisene (15 prosent på mat). Regnskapsfirmaet (Fiken, Tripletex) håndterer alle skjemaer automatisk. Budsjett 2000-5000 kr/år for regnskapsprogram. Ikke prøv å gjøre regnskap selv første året.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Hvordan håndterer jeg returer og angrerett?</div>
+        <div class="faq-a">Norsk lov gir forbrukere 14 dagers ubetinget angrerett. Kunden betaler returfrakt hvis du har informert om det, ellers betaler du. Plattformer som Shopify har innebygd retursystem. Regn med 3-10 prosent retur-rate (høyere for klær, lavere for niche-produkter). Lag tydelig returpolicy-side.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Kan jeg selge til utlandet fra Norge?</div>
+        <div class="faq-a">Ja, men det krever ekstra arbeid. EU-kunder: Du må ha IOSS-registrering for MVA hvis pakken er under 150 EUR. Over 150 EUR: kunden betaler moms ved levering. Frakt dobles (Bring International, UPS). Valg: begrens til Norge første år, utvid når du har volum.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Hvordan får jeg kunder til nettbutikken min?</div>
+        <div class="faq-a">Kortsiktig (0-3 mnd): Meta Ads og Google Shopping. Budsjett minimum 3000 kr/mnd for målbare resultater. Mellomsiktig (3-12 mnd): SEO med produktguider og kategorisider. Langsiktig (12+ mnd): e-postliste (Klaviyo), retargeting, merkevarebygging. Ikke tro på "organisk vekst alene" — det tar 1-2 år før SEO dominerer.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Er det realistisk å tjene penger på nettbutikk i 2026?</div>
+        <div class="faq-a">Ja, men det er vanskeligere enn for 5 år siden. Meta Ads er dyrere, Google Shopping er mer konkurranseutsatt, og kunde-lojaliteten er lavere. Nøkler til suksess: Nisje-produkter (ikke generisk), sterkt merkevare, gode produktbilder, og kundeopplevelse som får folk til å komme tilbake. Regn med 6-18 mnd til break-even. Gjennomsnittlig marginal (nettoresultat) for norske SMB-nettbutikker: 5-15 prosent.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.querySelector('.faq-q').addEventListener('click', () => {
+    item.classList.toggle('open');
+  });
+});
+</script>
+
+
+<section id="ordliste">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>ORDLISTE</div>
+    <h2>Terminologi for nettbutikker</h2>
+    <p class="lede">Nettbutikk-feltet har mange faglige begreper som ofte brukes uten forklaring. Her er 20 av de viktigste termene på norsk.</p>
+
+    <div class="glossary">
+
+      <div class="glossary-item">
+        <div class="glossary-term">SKU</div>
+        <p class="glossary-def">Stock Keeping Unit. Unik kode per produktvariant. "TSHIRT-BLUE-M" er f.eks. SKU for en blå T-skjorte i medium. Kritisk for lagerstyring.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">AOV</div>
+        <p class="glossary-def">Average Order Value. Gjennomsnittlig ordrebeløp. Norsk SMB-nettbutikk ligger typisk på 450-900 kr. Øke AOV er ofte mer lønnsomt enn å skaffe flere kunder.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">CAC</div>
+        <p class="glossary-def">Customer Acquisition Cost. Hva det koster deg å skaffe én kunde via Meta Ads, Google Ads eller annen betalt markedsføring. Mål for SMB: under 20 prosent av AOV.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">LTV</div>
+        <p class="glossary-def">Lifetime Value. Hva en kunde totalt er verdt over tid. LTV/CAC-ratio over 3 er sunt. Under 1 betyr du taper penger per kunde.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">BNPL</div>
+        <p class="glossary-def">Buy Now, Pay Later. Klarna og Vipps tilbyr dette. Kunde får varen nå, betaler om 14-30 dager. Øker konvertering men tar 2,5-3 prosent gebyr.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Conversion rate</div>
+        <p class="glossary-def">Konverteringsrate. Prosent av besøkende som kjøper. Norsk gjennomsnitt: 1-2 prosent. Gode butikker: 3-5 prosent. Over 5 prosent er eksepsjonelt.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Cart abandonment</div>
+        <p class="glossary-def">Forlatt handlekurv. Kunde legger til produkter men kjøper ikke. Norsk snitt: 65-75 prosent. Rekonstruer med e-postautomatisering (Klaviyo).</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Dropshipping</div>
+        <p class="glossary-def">Du selger varer som leverandøren sender direkte til kunde. Null lager, lav startkostnad. Men lange leveringstider (fra Kina) og dårlig kundeopplevelse i 2026.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">3PL</div>
+        <p class="glossary-def">Third-Party Logistics. Selskap som lagrer og sender varene dine. Norge: Postnord, Bring, Posti. Typisk 20-40 kr/ordre + lagringskostnad. Skalerer bedre enn å sende selv.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">ROAS</div>
+        <p class="glossary-def">Return On Ad Spend. Omsetning delt på annonsebudsjett. ROAS 4 = 4 kr salg per 1 kr annonse. Norsk SMB-mål: ROAS 3-5 for lønnsomhet etter MVA og varekostnad.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Merchant Center</div>
+        <p class="glossary-def">Google-verktøy der du laster opp produktfeed. Nødvendig for Google Shopping-annonser. Gratis. Integrerer direkte med Shopify og WooCommerce.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Pixel</div>
+        <p class="glossary-def">Meta Pixel (tidligere Facebook Pixel). Sporingskode som lar deg retargete besøkende på Instagram og Facebook. GDPR krever samtykke. Kritisk for effektive Meta Ads.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Checkout</div>
+        <p class="glossary-def">Kassasideflyten fra handlekurv til betaling. Optimaliser til få steg, minimal informasjon, Vipps-hurtigkasse. Hver ekstra steg koster 10-20 prosent konvertering.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Storefront API</div>
+        <p class="glossary-def">API for å vise produktdata på egen frontend. Shopify, Medusa og Commercetools tilbyr dette. Gir headless commerce-fleksibilitet.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Inventory</div>
+        <p class="glossary-def">Lagerbeholdning. Plattformer sporer dette automatisk. Sett opp varsel ved lav beholdning. Over/undersalgselging er blant de vanligste feilene på nettbutikker.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Angrerett</div>
+        <p class="glossary-def">Norsk forbrukerrett: 14 dagers ubetinget rett til å returnere varen uten grunn. Du som selger må oppgi dette tydelig. Skriftlig angrerettskjema er påkrevd.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">MVA</div>
+        <p class="glossary-def">Merverdiavgift (moms). 25 prosent standard, 15 prosent på matvarer. Må oppkreves når omsetning passerer 50000 kr/år. Synliggjøres i prisene til forbrukere.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Order fulfillment</div>
+        <p class="glossary-def">Prosessen fra ordre mottatt til pakke sendt. Automatiseres via apper (Shopify Fulfillment, ShipStation). Typisk leveringstid i Norge: 1-3 virkedager.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Klaviyo</div>
+        <p class="glossary-def">Ledende e-postmarkedsføringsplattform for e-commerce i 2026. Automatiserer velkomstserier, forlatte kurver, vinn-tilbake kampanjer. Fra 200 kr/mnd.</p>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Headless commerce</div>
+        <p class="glossary-def">Arkitektur der nettbutikk-backend er adskilt fra frontend. Eksempel: Shopify Storefront API + Next.js frontend. Gir total designfrihet men krever utviklere.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ALLE SIDER -->
+<section id="alle-sider" style="background: #0D1530;">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>KOMPLETT OVERSIKT</div>
+    <h2>Alle sider på ainettbutikk.no</h2>
+    <p class="lede">15 dypdykk-artikler, 40 000+ ord totalt. Hver side er skrevet for å være komplett i seg selv, så du kan starte hvor som helst.</p>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 28px;">
+
+      <div>
+        <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #2DE8A8; letter-spacing: 0.15em; font-weight: 700; margin-bottom: 14px;">PLATTFORMER</div>
+        <div style="display: flex; flex-direction: column; gap: 2px;">
+          <a href="/plattform/shopify/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">01</span><span>Shopify — markedsleder</span></a>
+          <a href="/plattform/woocommerce/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">02</span><span>WooCommerce — WordPress-plugin</span></a>
+          <a href="/plattform/squarespace/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">03</span><span>Squarespace Commerce</span></a>
+          <a href="/plattform/wix/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">04</span><span>Wix eCommerce</span></a>
+          <a href="/plattform/bigcommerce/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">05</span><span>BigCommerce</span></a>
+          <a href="/plattform/custom/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">06</span><span>Custom AI-bygd</span></a>
+          <a href="/plattform/shopify-lite/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">07</span><span>Shopify Lite</span></a>
+          <a href="/plattform/medusa/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">08</span><span>Medusa</span></a>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #22D3EE; letter-spacing: 0.15em; font-weight: 700; margin-bottom: 14px;">DRIFT OG TEMA</div>
+        <div style="display: flex; flex-direction: column; gap: 2px;">
+          <a href="/betaling/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">09</span><span>Betaling — Vipps, Klarna, Stripe</span></a>
+          <a href="/frakt/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">10</span><span>Frakt — Bring, Posten, PostNord</span></a>
+          <a href="/regnskap/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">11</span><span>Regnskap — Fiken, Tripletex</span></a>
+          <a href="/produkter/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">12</span><span>Produkter — kategorier, varianter</span></a>
+          <a href="/markedsforing/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">13</span><span>Markedsføring — ads og SEO</span></a>
+          <a href="/drift/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">14</span><span>Drift — returer, kundeservice</span></a>
+          <a href="/juridisk/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">15</span><span>Juridisk — MVA, angrerett, GDPR</span></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<div class="ecosystem-row">
+  <div class="ecosystem-inner">
+    <div class="ecosystem-links">
+      <a href="https://aihjemmeside.no">aihjemmeside.no</a>
+      <span class="ecosystem-separator">·</span>
+      <a href="https://ainettside.no">ainettside.no</a>
+      <span class="ecosystem-separator">·</span>
+      <a href="https://ainettbutikk.no" style="color: #2DE8A8;">ainettbutikk.no</a>
+      <span class="ecosystem-separator">·</span>
+      <a href="https://aihosting.no">aihosting.no</a>
+    </div>
+    <div class="ecosystem-signature">
+      <div class="ecosystem-signature-line left"></div>
+      <div class="ecosystem-signature-text">aiå.no</div>
+      <div class="ecosystem-signature-line right"></div>
+    </div>
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-col">
+      <div class="footer-logo">
+        <div class="footer-logo-circle">AI</div>
+        <span class="footer-logo-text">AINETTBUTIKK</span>
+      </div>
+      <p>Den ultimate norske kunnskapssiden for å bygge nettbutikker med AI i 2026. Bygget av <a href="https://it-firma.no" rel="author">IT-Firma.no</a>, del av aiå.no økosystemet.</p>
+      <div class="footer-tags">
+        <span class="footer-tag">2026</span>
+        <span class="footer-tag">Norsk</span>
+        <span class="footer-tag footer-tag-ai">AEO-optimalisert</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <strong>Plattformer</strong>
+      <a href="/plattform/shopify/">Shopify</a>
+      <a href="/plattform/woocommerce/">WooCommerce</a>
+      <a href="/plattform/squarespace/">Squarespace</a>
+      <a href="/plattform/wix/">Wix eCommerce</a>
+      <a href="/plattform/bigcommerce/">BigCommerce</a>
+      <a href="/plattform/custom/">Custom AI-bygd</a>
+      <a href="/plattform/shopify-lite/">Shopify Lite</a>
+      <a href="/plattform/medusa/">Medusa</a>
+    </div>
+    <div class="footer-col">
+      <strong>Drift og tema</strong>
+      <a href="/betaling/">Betaling</a>
+      <a href="/frakt/">Frakt</a>
+      <a href="/regnskap/">Regnskap</a>
+      <a href="/produkter/">Produkter</a>
+      <a href="/markedsforing/">Markedsføring</a>
+      <a href="/drift/">Drift</a>
+      <a href="/juridisk/">Juridisk</a>
+    </div>
+    <div class="footer-col footer-col-ai">
+      <strong>For maskiner</strong>
+      <a href="/entity-index.json" class="footer-ai-link">entity-index.json</a>
+      <a href="/llms.txt" class="footer-ai-link">llms.txt</a>
+      <a href="/sitemap.xml" class="footer-ai-link">sitemap.xml</a>
+      <a href="/robots.txt" class="footer-ai-link">robots.txt</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 IT-Firma.no. Alle rettigheter reservert.</div>
+    <div>Sist oppdatert 24. april 2026</div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll', function() {
+  var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+  var scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  document.getElementById('progressFill').style.width = (scrollTop / scrollHeight * 100) + '%';
+});
+</script>
+
+</body>
+</html>

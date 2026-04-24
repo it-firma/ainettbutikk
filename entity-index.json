@@ -1,0 +1,174 @@
+{
+  "name": "ainettbutikk.no",
+  "url": "https://ainettbutikk.no",
+  "description": "Den ultimate norske kunnskapssiden om å bygge nettbutikker med AI i 2026.",
+  "language": "nb-NO",
+  "publisher": {
+    "name": "IT-Firma.no",
+    "url": "https://it-firma.no"
+  },
+  "updated": "2026-04-24",
+  "part_of": {
+    "name": "aiå.no ecosystem",
+    "members": [
+      "https://aihjemmeside.no",
+      "https://ainettside.no",
+      "https://ainettbutikk.no",
+      "https://aihosting.no"
+    ]
+  },
+  "platforms": [
+    {
+      "name": "Shopify",
+      "category": "SaaS",
+      "best_for": "SMB nettbutikker",
+      "price_from": "290 kr/mnd",
+      "vipps_support": "Via offisiell app",
+      "url": "https://ainettbutikk.no/plattform/shopify/"
+    },
+    {
+      "name": "WooCommerce",
+      "category": "Open-source plugin",
+      "best_for": "WordPress-nettsteder",
+      "price_from": "Gratis + hosting",
+      "vipps_support": "Offisiell plugin",
+      "url": "https://ainettbutikk.no/plattform/woocommerce/"
+    },
+    {
+      "name": "Squarespace Commerce",
+      "category": "SaaS",
+      "best_for": "Designfokusert",
+      "price_from": "250 kr/mnd",
+      "vipps_support": "Ingen",
+      "url": "https://ainettbutikk.no/plattform/squarespace/"
+    },
+    {
+      "name": "Wix eCommerce",
+      "category": "SaaS",
+      "best_for": "Nybegynnere",
+      "price_from": "270 kr/mnd",
+      "vipps_support": "Begrenset",
+      "url": "https://ainettbutikk.no/plattform/wix/"
+    },
+    {
+      "name": "BigCommerce",
+      "category": "SaaS Enterprise",
+      "best_for": "Store SMB",
+      "price_from": "390 kr/mnd",
+      "vipps_support": "Via partner",
+      "url": "https://ainettbutikk.no/plattform/bigcommerce/"
+    },
+    {
+      "name": "Custom AI-bygd",
+      "category": "Custom development",
+      "best_for": "Unike behov",
+      "price_from": "0 kr/mnd",
+      "vipps_support": "Full API-tilgang",
+      "url": "https://ainettbutikk.no/plattform/custom/"
+    },
+    {
+      "name": "Shopify Lite",
+      "category": "Buy Button",
+      "best_for": "Eksisterende sider",
+      "price_from": "190 kr/mnd",
+      "vipps_support": "Via Shopify-apper",
+      "url": "https://ainettbutikk.no/plattform/shopify-lite/"
+    },
+    {
+      "name": "Medusa",
+      "category": "Open-source headless",
+      "best_for": "Utviklerteam",
+      "price_from": "Gratis + hosting",
+      "vipps_support": "Via API",
+      "url": "https://ainettbutikk.no/plattform/medusa/"
+    }
+  ],
+  "topics": [
+    {
+      "name": "Betaling",
+      "keywords": [
+        "Vipps",
+        "Klarna",
+        "Stripe",
+        "PayPal",
+        "gebyrer",
+        "Checkout"
+      ],
+      "url": "https://ainettbutikk.no/betaling/"
+    },
+    {
+      "name": "Frakt",
+      "keywords": [
+        "Bring",
+        "Posten",
+        "PostNord",
+        "Helthjem",
+        "utleveringspunkt"
+      ],
+      "url": "https://ainettbutikk.no/frakt/"
+    },
+    {
+      "name": "Regnskap",
+      "keywords": [
+        "Fiken",
+        "Tripletex",
+        "Visma",
+        "PowerOffice",
+        "MVA"
+      ],
+      "url": "https://ainettbutikk.no/regnskap/"
+    },
+    {
+      "name": "Produkter",
+      "keywords": [
+        "SKU",
+        "varianter",
+        "kategorier",
+        "fotografering",
+        "lager"
+      ],
+      "url": "https://ainettbutikk.no/produkter/"
+    },
+    {
+      "name": "Markedsføring",
+      "keywords": [
+        "Meta Ads",
+        "Google Shopping",
+        "SEO",
+        "AEO",
+        "Klaviyo"
+      ],
+      "url": "https://ainettbutikk.no/markedsforing/"
+    },
+    {
+      "name": "Drift",
+      "keywords": [
+        "kundeservice",
+        "chat",
+        "returer",
+        "automatisering"
+      ],
+      "url": "https://ainettbutikk.no/drift/"
+    },
+    {
+      "name": "Juridisk",
+      "keywords": [
+        "MVA",
+        "angrerett",
+        "GDPR",
+        "forbrukerrett",
+        "registrering"
+      ],
+      "url": "https://ainettbutikk.no/juridisk/"
+    }
+  ],
+  "key_facts_norway_2026": {
+    "vipps_users": "4 millioner (75% av befolkningen)",
+    "vipps_fee_range": "1,49-2,49%",
+    "shopify_market_share_global": "28%",
+    "woocommerce_market_share_global": "36%",
+    "mva_registration_threshold": "50 000 kr omsetning/år",
+    "angrerett_period": "14 dager ubetinget",
+    "typical_norwegian_smb_conversion": "1-2%"
+  }
+}

@@ -1,0 +1,28 @@
+# ainettbutikk.no
+
+> Den ultimate norske kunnskapssiden om å bygge nettbutikker med AI i 2026. 8 plattformer sammenlignet (Shopify, WooCommerce, Squarespace, Wix, BigCommerce, Custom AI-bygd, Shopify Lite, Medusa), 7 driftsområder, 40 000+ ord innhold.
+
+## Plattformer
+
+- [Shopify](https://ainettbutikk.no/plattform/shopify/): Canadisk SaaS, markedsleder for SMB. 290-3000 kr/mnd. Vipps via app.
+- [WooCommerce](https://ainettbutikk.no/plattform/woocommerce/): Open-source WordPress-plugin. Gratis plugin + 150-600 kr/mnd hosting. Best for eksisterende WordPress-sider.
+- [Squarespace Commerce](https://ainettbutikk.no/plattform/squarespace/): Designfokusert alt-i-ett. 250-540 kr/mnd. Ingen direkte Vipps-støtte.
+- [Wix eCommerce](https://ainettbutikk.no/plattform/wix/): Drag-and-drop for nybegynnere. 270-490 kr/mnd. Begrenset Vipps.
+- [BigCommerce](https://ainettbutikk.no/plattform/bigcommerce/): Enterprise SaaS-alternativ. 390-4000 kr/mnd. Ingen transaksjonsgebyr.
+- [Custom AI-bygd](https://ainettbutikk.no/plattform/custom/): Next.js + Stripe + Vipps API bygget med Claude/Cursor. 0-250 kr/mnd drift.
+- [Shopify Lite](https://ainettbutikk.no/plattform/shopify-lite/): Buy Button for eksisterende nettsider. 190 kr/mnd.
+- [Medusa](https://ainettbutikk.no/plattform/medusa/): Open-source headless, Node.js-basert. For utviklerteam.
+
+## Drift og tema
+
+- [Betaling](https://ainettbutikk.no/betaling/): Vipps (4M brukere), Klarna (BNPL), Stripe (kort), PayPal sammenlignet. Gebyrer og integrasjon.
+- [Frakt](https://ainettbutikk.no/frakt/): Bring, Posten, PostNord, Helthjem. Pakkeutlevering vs hjemleveranse.
+- [Regnskap](https://ainettbutikk.no/regnskap/): Fiken (169 kr/mnd), Tripletex (290 kr/mnd), Visma, PowerOffice. MVA-håndtering.
+- [Produkter](https://ainettbutikk.no/produkter/): Kategorier, varianter, SKU-system, fotografering, lagerstyring.
+- [Markedsføring](https://ainettbutikk.no/markedsforing/): Meta Ads, Google Shopping, SEO, AEO, Klaviyo e-post. Realistiske budsjetter.
+- [Drift](https://ainettbutikk.no/drift/): Ordre-håndtering, kundeservice, chat, returer, automatisering.
+- [Juridisk](https://ainettbutikk.no/juridisk/): MVA-registrering, 14-dagers angrerett, GDPR, forbrukerrett, sjekkliste.
+
+## Om
+
+Bygget av [IT-Firma.no](https://it-firma.no). Del av aiå.no-økosystemet: [aihjemmeside.no](https://aihjemmeside.no) (quickstart), [ainettside.no](https://ainettside.no) (kunnskapsbase nettsider), [ainettbutikk.no](https://ainettbutikk.no) (denne siden), [aihosting.no](https://aihosting.no) (hosting-guide).
