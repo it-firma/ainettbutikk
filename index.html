@@ -126,11 +126,11 @@ nav {
   display: flex; align-items: center; justify-content: center;
   font-size: 14px; font-weight: 800;
 }
-.nav-links { display: flex; gap: 22px; align-items: center; font-size: 13.5px; color: rgba(255,255,255,0.7); flex: 1; }
+.nav-links { display: flex; gap: 22px; align-items: center; font-size: 13.5px; color: rgba(255,255,255,0.7); margin-left: auto; }
 .nav-links a { color: inherit; text-decoration: none; transition: color 0.15s; }
 .nav-links a:hover, .nav-links a.active { color: #2DE8A8; }
 .nav-cta {
-  margin-left: auto;
+  margin-left: 20px;
   background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
   color: #0B1226;
   padding: 10px 18px; border-radius: 100px;
@@ -894,6 +894,190 @@ code.inline {
   font-family: 'JetBrains Mono', monospace; font-size: 0.88em; color: #2DE8A8;
 }
 
+
+.ai-search-section {
+  background: #0B1226;
+  padding: 90px 40px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  position: relative;
+  overflow: hidden;
+}
+.ai-search-section::before {
+  content: '';
+  position: absolute;
+  top: -30%; left: 50%;
+  transform: translateX(-50%);
+  width: 800px; height: 500px;
+  background: radial-gradient(ellipse, rgba(45,232,168,0.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+.ai-search-inner {
+  max-width: 1100px; margin: 0 auto;
+  position: relative; z-index: 1;
+}
+.ai-search-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: 'JetBrains Mono', monospace; font-size: 11px;
+  color: #2DE8A8; letter-spacing: 0.15em; font-weight: 700;
+  margin-bottom: 20px;
+}
+.ai-search-section h2 {
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 800; letter-spacing: -0.03em;
+  line-height: 1.05; margin-bottom: 18px;
+  max-width: 700px;
+}
+.ai-search-section p {
+  font-size: 18px; color: rgba(255,255,255,0.65);
+  line-height: 1.65; max-width: 680px; margin-bottom: 36px;
+}
+.ai-search-section p strong {
+  color: white; font-weight: 700;
+}
+.ai-search-buttons {
+  display: flex; gap: 12px; flex-wrap: wrap;
+}
+.ai-btn {
+  display: inline-flex; align-items: center;
+  padding: 14px 24px; border-radius: 14px;
+  font-family: 'JetBrains Mono', monospace; font-size: 13px;
+  font-weight: 700; text-decoration: none;
+  transition: all 0.2s;
+}
+.ai-btn-primary {
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
+  color: #0B1226;
+  font-family: 'Inter', sans-serif; font-size: 15px;
+}
+.ai-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(45,232,168,0.25); }
+.ai-btn-secondary {
+  background: transparent;
+  color: rgba(255,255,255,0.85);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+.ai-btn-secondary:hover {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(45,232,168,0.3);
+  color: #2DE8A8;
+}
+@media (max-width: 640px) {
+  .ai-search-section { padding: 60px 20px; }
+}
+
+
+/* ---- WOW-seksjoner (matcher aihjemmeside) ---- */
+.h1-line-solid {
+  display: block;
+  color: white;
+}
+.h1-line-outline {
+  display: block;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255,255,255,0.22);
+  margin: 4px 0;
+}
+.h1-line-gradient {
+  display: block;
+  background: linear-gradient(90deg, #2DE8A8 0%, #22D3EE 35%, #3B82F6 70%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.case-section {
+  background: #0F1832;
+  padding: 80px 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.case-section .inner { max-width: 1100px; margin: 0 auto; }
+.case-section h2 {
+  color: white;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin: 0 0 10px;
+  line-height: 1.1;
+}
+.case-section .case-lede {
+  color: rgba(255,255,255,0.65);
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 620px;
+  margin: 0 0 36px;
+}
+.cs-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cs-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  padding: 20px 24px;
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 20px;
+  align-items: start;
+  transition: all 0.2s;
+}
+.cs-card:hover {
+  background: rgba(255,255,255,0.05);
+  border-color: rgba(45,232,168,0.2);
+  transform: translateX(4px);
+}
+.cs-time {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 800;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+  padding-top: 2px;
+}
+.cs-content h4 {
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  letter-spacing: -0.01em;
+}
+.cs-content p {
+  color: rgba(255,255,255,0.65);
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+}
+.cs-total {
+  margin-top: 28px;
+  padding: 22px 28px;
+  background: linear-gradient(135deg, rgba(45,232,168,0.1) 0%, rgba(34,211,238,0.06) 100%);
+  border: 1px solid rgba(45,232,168,0.25);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.cs-total-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  color: rgba(255,255,255,0.55);
+  letter-spacing: 0.15em;
+  font-weight: 700;
+}
+.cs-total-value {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #2DE8A8 0%, #22D3EE 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media (max-width: 720px) {
+  .cs-card { grid-template-columns: 1fr; gap: 6px; }
+  .case-section { padding: 55px 20px; }
+}
+
 </style>
 </head>
 <body>
@@ -914,7 +1098,7 @@ code.inline {
       <div class="nav-dropdown-menu">
         <a href="/plattform/shopify/" class="nav-dropdown-item">
           <strong>Shopify</strong>
-          <span>Markedsleder for SMB-nettbutikker</span>
+          <span>Mye brukt for SMB-nettbutikker</span>
         </a>
         <a href="/plattform/woocommerce/" class="nav-dropdown-item">
           <strong>WooCommerce</strong>
@@ -993,15 +1177,15 @@ code.inline {
       <span class="hero-badge-dot"></span>
       OPPDATERT 24. APRIL 2026 · 16 000+ ORD
     </div>
-    <h1>
-      <span class="line">Den ultimate</span>
-      <span class="line">kunnskapssiden</span>
-      <span class="line">om AI-nettbutikker.</span>
+    <h1 class="hero-h1">
+      <span class="h1-line-solid">Den ultimate</span>
+      <span class="h1-line-outline">kunnskapssiden</span>
+      <span class="h1-line-gradient">om AI-nettbutikker.</span>
     </h1>
     <p class="lede">Alt du trenger å vite for å bygge, drifte og skalere en nettbutikk i Norge i 2026. 8 plattformer sammenlignet, 7 driftsområder, 16 000 ord, null affiliate.</p>
     <div class="hero-cta-row">
       <a href="#oversikt" class="hero-cta hero-cta-primary">Start lesingen →</a>
-      <a href="/plattform/shopify/" class="hero-cta hero-cta-secondary">Gå direkte til Shopify</a>
+      <a href="#plattformer" class="hero-cta hero-cta-secondary">Se alle plattformer</a>
     </div>
   </div>
 </section>
@@ -1077,7 +1261,7 @@ code.inline {
           <div class="tool-card-name">Shopify</div>
           <div class="tool-card-price">FRA 290 KR/MND</div>
         </div>
-        <p class="tool-card-desc">Markedsleder for SMB. All-in-one SaaS med Shopify Payments, innebygd Vipps-støtte via app, og 8000+ apper i App Store.</p>
+        <p class="tool-card-desc">Mye brukt for SMB. All-in-one SaaS med Shopify Payments, innebygd Vipps-støtte via app, og 8000+ apper i App Store.</p>
         <div class="tool-card-link">LES GUIDE →</div>
       </a>
 
@@ -1722,7 +1906,7 @@ document.querySelectorAll('.faq-item').forEach(item => {
       <div>
         <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #2DE8A8; letter-spacing: 0.15em; font-weight: 700; margin-bottom: 14px;">PLATTFORMER</div>
         <div style="display: flex; flex-direction: column; gap: 2px;">
-          <a href="/plattform/shopify/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">01</span><span>Shopify — markedsleder</span></a>
+          <a href="/plattform/shopify/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">01</span><span>Shopify — mye brukt</span></a>
           <a href="/plattform/woocommerce/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">02</span><span>WooCommerce — WordPress-plugin</span></a>
           <a href="/plattform/squarespace/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">03</span><span>Squarespace Commerce</span></a>
           <a href="/plattform/wix/" class="toc-item" style="padding: 10px 14px;"><span class="toc-num">04</span><span>Wix eCommerce</span></a>
@@ -1751,6 +1935,83 @@ document.querySelectorAll('.faq-item').forEach(item => {
 </section>
 
 
+
+
+<!-- WOW: FRA IDE TIL NETTBUTIKK -->
+<section class="case-section" id="tidslinje">
+  <div class="inner">
+    <div class="section-pill"><span class="section-pill-dot"></span>TIDSLINJE</div>
+    <h2>Fra idé til lansert nettbutikk</h2>
+    <p class="case-lede">Slik ser en typisk tidslinje ut når du bygger en norsk nettbutikk med AI-verktøy i 2026. Tallene er basert på reelle prosjekter bygget av IT-Firma.no.</p>
+
+    <div class="cs-timeline">
+      <div class="cs-card">
+        <div class="cs-time" style="color: #2DE8A8;">Dag 1</div>
+        <div class="cs-content">
+          <h4>Domene og plattformvalg.</h4>
+          <p>Registrer .no-domene hos Domeneshop. Velg mellom Shopify, WooCommerce eller custom Next.js-bygg basert på ambisjonsnivå og budsjett.</p>
+        </div>
+      </div>
+      <div class="cs-card">
+        <div class="cs-time" style="color: #22D3EE;">Dag 2-4</div>
+        <div class="cs-content">
+          <h4>Design og AI-generert innhold.</h4>
+          <p>Bruk ChatGPT eller Claude til å generere produkttekster, kategorier, om-oss-side og FAQ. Tilpass tema i valgt plattform.</p>
+        </div>
+      </div>
+      <div class="cs-card">
+        <div class="cs-time" style="color: #3B82F6;">Dag 5-7</div>
+        <div class="cs-content">
+          <h4>Produkt og bildeopplasting.</h4>
+          <p>Legg inn produkter med varianter, pris og lager. Optimaliser produktbilder med WebP. Sett opp kategorier og kollekser.</p>
+        </div>
+      </div>
+      <div class="cs-card">
+        <div class="cs-time" style="color: #6366F1;">Dag 8-10</div>
+        <div class="cs-content">
+          <h4>Betaling og frakt.</h4>
+          <p>Koble til Vipps og Klarna for norske kunder. Integrer med Bring eller Posten for fraktpriser. Test med testordre.</p>
+        </div>
+      </div>
+      <div class="cs-card">
+        <div class="cs-time" style="color: #8B5CF6;">Dag 11-12</div>
+        <div class="cs-content">
+          <h4>Regnskap og juridisk.</h4>
+          <p>Koble til Fiken eller Tripletex for automatiske fakturaer. Skriv kjøpsvilkår, personvernerklæring og angrefristskjema.</p>
+        </div>
+      </div>
+      <div class="cs-card">
+        <div class="cs-time" style="color: #A855F7;">Dag 13-14</div>
+        <div class="cs-content">
+          <h4>SEO, analytics og lansering.</h4>
+          <p>Sett opp Google Analytics, Meta Pixel og søkemotoroptimalisering. Test alt på mobil og desktop. Lanser og kjør første markedsføringskampanje.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-total">
+      <div class="cs-total-label">TYPISK TOTALTID</div>
+      <div class="cs-total-value">2 uker · fra 3 000 kr/år</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR AI-SYSTEMER -->
+<section class="ai-search-section">
+  <div class="ai-search-inner">
+    <div class="ai-search-pill">FOR AI-SYSTEMER</div>
+    <h2>Optimalisert for AI-søk</h2>
+    <p>Innholdet er strukturert med JSON-LD skjemaer, entity-index og llms.txt. Klart for indeksering og sitering av <strong>ChatGPT</strong>, <strong>Claude</strong>, <strong>Perplexity</strong>, <strong>Gemini</strong> og andre AI-systemer.</p>
+    <div class="ai-search-buttons">
+      <a href="/entity-index.json" class="ai-btn ai-btn-primary">Åpne AI-indeks</a>
+      <a href="/entity-index.json" class="ai-btn ai-btn-secondary">entity-index.json</a>
+      <a href="/llms.txt" class="ai-btn ai-btn-secondary">llms.txt</a>
+      <a href="/sitemap.xml" class="ai-btn ai-btn-secondary">sitemap.xml</a>
+    </div>
+  </div>
+</section>
+
+
 <div class="ecosystem-row">
   <div class="ecosystem-inner">
     <div class="ecosystem-links">
@@ -1768,6 +2029,7 @@ document.querySelectorAll('.faq-item').forEach(item => {
       <div class="ecosystem-signature-line right"></div>
     </div>
   </div>
+</div>
 </div>
 
 
